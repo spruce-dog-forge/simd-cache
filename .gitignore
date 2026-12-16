@@ -1,0 +1,7 @@
+# simd-cache (spruce-dog-forge) local ignores
+*.log
+.DS_Store
+.env.*.local
+.direnv/
+.idea/
+coverage/
